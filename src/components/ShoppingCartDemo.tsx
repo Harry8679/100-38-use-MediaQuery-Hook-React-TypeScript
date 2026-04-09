@@ -87,7 +87,7 @@ export const ShoppingCartDemo = () => {
         </div>
 
         {/* Cart Summary */}
-        <div className="p-4 bg-gradient-to-r from-green-100 to-blue-100 dark:from-green-900/20 dark:to-blue-900/20 rounded-lg">
+        <div className="p-4 bg-linear-to-r from-green-100 to-blue-100 dark:from-green-900/20 dark:to-blue-900/20 rounded-lg">
           <div className="flex items-center justify-between mb-2">
             <span className="font-semibold text-gray-800 dark:text-white">
               Articles dans le panier :
