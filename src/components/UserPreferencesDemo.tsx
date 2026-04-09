@@ -133,7 +133,7 @@ export const UserPreferencesDemo = () => {
         </div>
 
         {/* Preview */}
-        <div className="p-6 bg-gradient-to-br from-blue-100 to-purple-100 dark:from-blue-900/20 dark:to-purple-900/20 rounded-xl">
+        <div className="p-6 bg-linear-to-br from-blue-100 to-purple-100 dark:from-blue-900/20 dark:to-purple-900/20 rounded-xl">
           <h4 className="font-bold text-gray-800 dark:text-white mb-4">
             Aperçu des préférences :
           </h4>
