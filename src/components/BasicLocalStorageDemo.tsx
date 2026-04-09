@@ -52,7 +52,7 @@ export const BasicLocalStorageDemo = () => {
         </div>
 
         {/* Display */}
-        <div className="p-6 bg-gradient-to-br from-blue-100 to-purple-100 dark:from-blue-900/20 dark:to-purple-900/20 rounded-xl text-center">
+        <div className="p-6 bg-linear-to-br from-blue-100 to-purple-100 dark:from-blue-900/20 dark:to-purple-900/20 rounded-xl text-center">
           <div className="text-lg text-gray-600 dark:text-gray-400 mb-2">
             Bonjour,
           </div>
