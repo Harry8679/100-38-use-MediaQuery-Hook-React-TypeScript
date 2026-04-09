@@ -1,12 +1,7 @@
-import './App.css'
+import { LocalStorageDemo } from './components/LocalStorageDemo';
 
 function App() {
-
-  return (
-    <h1 className="text-3xl font-bold underline">
-      Hello world!
-    </h1>
-  )
+  return <LocalStorageDemo />;
 }
 
-export default App
+export default App;
